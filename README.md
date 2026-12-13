@@ -1,3 +1,20 @@
+> **This repository is the StartEditor fork of TurboWarp's `scratch-gui`.**
+>
+> StartEditor is a Scratch mod built on TurboWarp. This fork carries StartEditor's
+> changes to the editor UI — menus, layout, theme.
+>
+> It is consumed by [`StartEditor`](https://github.com/stellar-3976500662/StartEditor) as a git submodule.
+>
+> | | |
+> | --- | --- |
+> | Upstream | https://github.com/TurboWarp/scratch-gui |
+> | License | GPL-3.0 (unchanged from upstream) |
+> | Changes | on top of upstream, kept minimal and reviewable |
+>
+> Everything below is the upstream README, kept as-is.
+
+---
+
 scratch-gui modified for use in [TurboWarp](https://turbowarp.org/)
 
 ## Setup
